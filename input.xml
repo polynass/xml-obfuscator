@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<employees>
+    <employee id="111">
+        <firstName>LOKESH</firstName>
+        <lastName>GUPTA</lastName>
+        <location>INDIA</location>
+    </employee>
+
+    <employee id="222">
+        <firstName>ALEX</firstName>
+        <lastName>GUSSIN</lastName>
+        <location>RUSSIA</location>
+    </employee>
+
+    <employee id="333">
+        <firstName>DAVID</firstName>
+        <lastName>FEEZOR</lastName>
+        <location>USA</location>
+    </employee>
+
+    <employee id="444">
+        <firstName>POLINA</firstName>
+        <lastName>KUZICHEVA</lastName>
+        <location>RUSSIA</location>
+    </employee>
+</employees>
